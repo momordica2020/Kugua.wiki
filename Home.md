@@ -1,4 +1,4 @@
-# MiraiKugua 苦 音 未 来
+# Kugua 苦音酱
 
 一款基于 [NapCatQQ](https://github.com/NapNeko/NapCatQQ) 框架的Bot。
 
